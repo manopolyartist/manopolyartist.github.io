@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en" data-side="night"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Manoj Manopoly portfolio</title>
+<meta name="claude:search" content="Studio-style portfolio of Manoj (Manopoly), a photographer, graphic designer and Meta Ads specialist in Durgapur: large lettering, scrolling words, club photography, brand work by client, ad results, services and contact.">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111113;--paper:#fff;--soft:#f3f3f2;--mute:#65656b;--line:#e2e2e0;--red:#e0392c;--hero:#9fb6b3;--stat:#8f140b;--on:#111113;color-scheme:light}
+:root[data-side=night]{--ink:#f4f4f2;--paper:#0b0b0c;--soft:#18181a;--mute:#a4a4aa;--line:#2b2b2f;--hero:#221d45;--stat:#ff8a7d;--on:#fff;color-scheme:dark}
+:root[data-side=night] [data-only=day],:root[data-side=day] [data-only=night]{display:none!important}
+.switch{display:inline-flex;gap:3px;padding:3px;border-radius:8px;background:var(--soft);border:1px solid var(--line)}
+.switch button{min-height:40px;padding:0 16px;border:0;border-radius:6px;background:none;font-size:14px;font-weight:700}
+.switch button[aria-pressed=true]{background:var(--red);color:#fff}
+.dock{display:none}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--paper);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif}
+img,video{display:block;max-width:100%} a,button{color:inherit;font:inherit} button,summary{cursor:pointer}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-weight:700;letter-spacing:-.045em;line-height:1;text-wrap:balance}
+h2{font-size:clamp(38px,6.5vw,82px);margin-bottom:12px} h3{font-size:clamp(26px,3.6vw,40px)} h3 em{display:block;font:600 14px Figtree,sans-serif;letter-spacing:0;color:var(--red);margin-top:8px}
+h4{font-size:19px;margin:36px 0 14px}
+.sub{color:var(--mute);max-width:56ch;margin-bottom:28px}
+section{padding:88px 0}
+.dark{background:#0b0b0c;color:#f4f4f2;--soft:#18181a;--mute:#a4a4aa;--line:#2b2b2f}
+body>nav{position:fixed;z-index:6;inset:0 0 auto;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+body>nav .wrap{display:flex;align-items:center;gap:26px;height:60px}
+body>nav a{text-decoration:none;font-size:14px;font-weight:600;padding:12px 0}
+.logo{color:var(--red);font-size:24px!important;font-weight:800!important;letter-spacing:-.05em;margin-right:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:0 20px;border:0;border-radius:6px;background:#f3f3f2;color:#111113;font-weight:700;text-decoration:none}
+.btn.red{background:var(--red);color:#fff} body>nav a.btn{min-height:40px;padding:0 14px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.intro{position:fixed;z-index:20;inset:0;display:grid;place-items:center;background:#000;color:var(--red);font-weight:800;font-size:56px;letter-spacing:-.05em;pointer-events:none;animation:intro 1.3s ease forwards}
+@keyframes intro{65%{opacity:1}100%{opacity:0;visibility:hidden}}
+.hero{position:relative;height:100svh;min-height:600px;max-height:900px;overflow:hidden;background:var(--hero);color:var(--on)}
+.hero .me{position:absolute;bottom:0;left:50%;translate:-50% 0;height:86%;max-width:none;width:auto}
+.hero h1{position:absolute;left:0;right:0;top:44%;text-align:center;color:#fff;font-size:clamp(70px,17vw,250px);letter-spacing:-.07em;text-shadow:0 6px 30px rgba(0,0,0,.28)}
+.hero h1 span{color:var(--red)}
+.hero .tag{position:absolute;top:104px;left:max(20px,calc(50% - 580px));max-width:17ch;text-wrap:balance;font-size:clamp(22px,2.6vw,34px);font-weight:700;letter-spacing:-.03em;line-height:1.1}
+.hero .stat{position:absolute;top:104px;right:max(20px,calc(50% - 580px));text-align:right;font-size:14px;font-weight:600;max-width:14ch}
+.hero .stat b{display:block;font-size:clamp(34px,4vw,56px);color:var(--stat);letter-spacing:-.04em;line-height:1}
+.hero .btns{position:absolute;left:max(20px,calc(50% - 580px));bottom:32px}
+.peek{position:absolute;right:max(20px,calc(50% - 580px));bottom:32px;width:190px;background:#fff;color:#111113;border-radius:10px;padding:7px;text-decoration:none;font-size:13px;font-weight:700}
+.peek img{border-radius:6px;aspect-ratio:5/4;object-fit:cover;width:100%;margin-bottom:6px}
+.words{position:relative;overflow:hidden;background:#111 center/cover;color:#fff;padding:0}
+.words>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.words p{position:relative;white-space:nowrap;font-weight:800;font-size:clamp(64px,13vw,190px);line-height:1.15;letter-spacing:-.06em;text-align:center;padding:5vh 0}
+.words p+p{border-top:1px solid rgba(255,255,255,.35)}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+.jump a,.tabs button{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid var(--line);border-radius:6px;background:transparent;text-decoration:none;font-weight:600;white-space:nowrap}
+.shot,.post,.piece,.still,.face{border:0;background:var(--soft);border-radius:10px;overflow:hidden;cursor:zoom-in}
+.faces{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;perspective:1100px;margin:28px 0 28px}
+.face{aspect-ratio:3/4.4;transition:transform .45s,filter .45s;filter:grayscale(1)}
+.face img{width:100%;height:100%;object-fit:cover}
+.face:nth-child(1){transform:rotateY(16deg)}.face:nth-child(2){transform:rotateY(7deg)}.face:nth-child(3){transform:rotateY(-7deg)}.face:nth-child(4){transform:rotateY(-16deg)}
+.face:hover,.face:focus-visible,.face.lit{filter:none;transform:none}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.shot img{width:100%;height:100%;aspect-ratio:9/16;object-fit:cover}
+.posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.post img{width:100%;height:auto;aspect-ratio:5/4;object-fit:cover}
+.extra{display:none}.open .extra{display:block}.more{display:flex;margin:24px auto 0}
+.reels{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(45%,200px),1fr));gap:16px}
+video{width:100%;background:#000;border-radius:10px}.reels video{aspect-ratio:9/16;object-fit:cover}
+figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+.films{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px;align-items:start}.films video{aspect-ratio:16/9;object-fit:contain}
+.say{font-size:clamp(28px,4.4vw,56px);font-weight:600;letter-spacing:-.035em;line-height:1.12;max-width:22ch;margin:0 auto}
+.say span{transition:opacity .25s}
+.who{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:56px;background:var(--soft);border-radius:10px;overflow:hidden}
+.who img{width:100%;height:100%;max-height:520px;object-fit:cover}
+.who div{padding:36px;align-self:center}
+.bento{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.bento>*{background:var(--soft);border-radius:10px;padding:26px;min-height:230px;display:flex;flex-direction:column;justify-content:space-between;gap:18px;text-decoration:none}
+.bento strong{font-size:26px;letter-spacing:-.03em;line-height:1.1}
+.bento .big{font-size:clamp(48px,6vw,76px);color:var(--red);letter-spacing:-.05em;line-height:1}
+.bento .pic{padding:0;overflow:hidden}.bento .pic img{width:100%;height:100%;object-fit:cover}
+.bento .chips{display:flex;flex-wrap:wrap;gap:6px}.chips span{background:var(--ink);color:var(--paper);border-radius:5px;padding:5px 10px;font-size:13px;font-weight:600}
+.bento .hello{background:var(--red);color:#fff}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:32px}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.panel[hidden]{display:none}
+.face.print img{object-position:center}
+.art{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(45%,250px),1fr));gap:10px;align-items:start}.piece img{width:100%;height:auto}
+.art.masonry{display:block;columns:3 160px;column-gap:10px}.masonry .piece{display:block;width:100%;margin-bottom:10px;break-inside:avoid}
+.stills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,500px),1fr));gap:12px}
+.still{display:flex;align-items:center;justify-content:center;background:#111113}.still img{width:100%;max-height:440px;object-fit:contain}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-block:2px solid var(--ink);margin-bottom:14px}
+.stats p{padding:18px 8px;text-align:center}.stats b{display:block;font-size:clamp(28px,6vw,64px);letter-spacing:-.04em;color:var(--red);line-height:1.1}
+.giant{font-size:clamp(80px,20vw,270px);letter-spacing:-.07em;text-align:center;line-height:.95;margin-bottom:40px}
+details{border-top:1px solid var(--line)}
+summary{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:88px;list-style:none;font-size:clamp(24px,3.8vw,44px);font-weight:700;letter-spacing:-.035em;line-height:1.1;padding:12px 0}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--red);font-weight:400}details[open] summary::after{content:"\2212"}
+.svc{display:grid;grid-template-columns:220px minmax(0,1fr);gap:28px;padding:0 0 28px;align-items:start}.svc img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.end{position:relative;text-align:center;padding:120px 0 110px;overflow:hidden}
+.end::before{content:"";position:absolute;inset:0;background-image:radial-gradient(1.2px 1.2px at 20% 30%,#fff,transparent),radial-gradient(1px 1px at 70% 15%,#ccc,transparent),radial-gradient(1.5px 1.5px at 45% 75%,#bbb,transparent),radial-gradient(1px 1px at 85% 60%,#fff,transparent),radial-gradient(1px 1px at 10% 85%,#999,transparent);background-size:230px 210px,170px 190px,290px 260px,210px 240px,190px 170px}
+.end .wrap{position:relative}.end h2{font-size:clamp(56px,11vw,150px)}
+.num{font-size:clamp(34px,7vw,72px);font-weight:700;letter-spacing:-.03em;margin:8px 0 24px;user-select:all}
+.end .btns{justify-content:center}.end .sub{margin-inline:auto}.mail{margin-top:28px;overflow-wrap:anywhere}
+.end .logo{display:block;margin-top:56px;font-size:34px!important}
+.js .rise{opacity:0;translate:0 36px;transition:opacity .6s,translate .6s}.js .rise.in{opacity:1;translate:none}
+dialog{margin:auto;border:0;background:transparent;max-width:96vw;max-height:96vh;overflow:visible;color:#fff}
+dialog::backdrop{background:rgba(0,0,0,.93)} dialog img{max-width:94vw;max-height:82vh;margin:auto}
+.bar{display:flex;gap:10px;justify-content:center;margin-top:12px}.bar button{min-height:44px;padding:0 20px;border:0;border-radius:6px;background:#2b2b2f;color:#fff}
+@media(max-width:760px){
+ body>nav .wrap{gap:14px} body>nav a.l{display:none}
+ section{padding:64px 0}
+ body>nav .switch{display:none} .end{padding-bottom:150px}
+ .dock{display:flex;position:fixed;z-index:7;left:50%;translate:-50% 0;bottom:calc(10px + env(safe-area-inset-bottom));box-shadow:0 8px 28px rgba(0,0,0,.4);border-radius:10px}
+ .dock .switch button{min-height:44px;padding:0 22px;white-space:nowrap}
+ .hero .tag{top:80px;font-size:22px}.hero .stat{top:80px;max-width:10ch}
+ .hero .me{height:66%} .hero h1{top:50%}
+ .peek{display:none} .hero .btns{right:20px;bottom:80px}.hero .btns .btn{flex:1}
+ .faces{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .grid,.posts{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .who,.bento,.svc{grid-template-columns:minmax(0,1fr)} .svc{gap:14px} .who div{padding:24px}
+ .tabs{flex-wrap:nowrap;overflow-x:auto;margin-inline:-20px;padding:4px 20px 10px}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}.intro{display:none}}
+
+.bar-top{position:fixed;z-index:8;left:0;top:0;height:3px;width:100%;background:var(--red);transform-origin:0 50%;transform:scaleX(0)}
+.ticker{display:block;width:100%;border:0;overflow:hidden;background:var(--red);color:#fff;padding:14px 0;font-weight:800;font-size:clamp(20px,3vw,34px);letter-spacing:-.03em;white-space:nowrap;text-align:left}
+.ticker>span{display:inline-block;animation:run 24s linear infinite}
+.ticker i{font-style:normal;padding:0 .6em;opacity:.55}
+.ticker.stop>span{animation-play-state:paused}
+@keyframes run{to{transform:translateX(-50%)}}
+.js .fx{opacity:0;translate:0 44px;scale:.94}
+.js .fx.in{opacity:1;translate:0 0;scale:1;transition:opacity .6s ease var(--d),translate .7s cubic-bezier(.2,.8,.2,1) var(--d),scale .7s cubic-bezier(.2,.8,.2,1) var(--d),transform .45s,filter .45s}
+.hero h1 .ch{color:inherit}
+.js .hero h1 .ch{display:inline-block;animation:drop .8s cubic-bezier(.2,1.4,.4,1) both;animation-delay:calc(1s + var(--i)*70ms)}
+@keyframes drop{from{opacity:0;transform:translateY(.6em) rotate(8deg)}}
+.js .hero .tag,.js .hero .stat,.js .hero .btns,.js .hero .peek{animation:up .7s ease both;animation-delay:1.5s}
+.js .hero .me{animation:up 1s cubic-bezier(.2,.8,.2,1) .9s both}
+@keyframes up{from{opacity:0;transform:translateY(40px)}}
+.js .peek img{animation:float 4s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-6px)}}
+.tilt{transition:transform .25s ease,filter .45s}
+.panel:not([hidden]){animation:up .45s ease}
+details[open] .svc{animation:up .45s ease}
+.btn{transition:transform .2s} .btn:active{transform:scale(.96)} @media(hover:hover){.btn:hover{transform:translateY(-2px)}}
+::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+</style></head><body>
+<div class="bar-top" aria-hidden="true"></div>
+<div class="intro" aria-hidden="true">manopoly</div>
+<nav aria-label="Main"><div class="wrap"><a class="logo" href="#home">manopoly</a><div class="switch" role="group" aria-label="Choose the work to see"><button data-go="night" aria-pressed="true">Night</button><button data-go="day" aria-pressed="false">Day</button></div><a class="l" data-only="night" href="#photos">Photos</a><a class="l" data-only="night" href="#reels">Reels</a><a class="l" data-only="night" href="#posters">Posters</a><a class="l" data-only="day" href="#brands">Brand work</a><a class="l" href="#services">Services</a><a href="#contact">Contact</a><a class="btn red" href="https://wa.me/918250006993" target="_blank" rel="noopener">WhatsApp</a></div></nav>
+<main>
+<header class="hero" id="home"><p class="tag" data-only="night">Club photos and reels that bring people in.</p><p class="tag" data-only="day">Design and ads that bring people in.</p><p class="stat"><b>4+</b>years in photo, video and editing</p>
+<img class="me" src="me.webp" alt="Manoj"><h1>mano<span>poly</span></h1>
+<div class="btns"><a class="btn red" href="https://wa.me/918250006993" target="_blank" rel="noopener">Let's talk</a><a class="btn" data-only="night" href="#night">See club work</a><a class="btn" data-only="day" href="#brands">See brand work</a></div>
+<a class="peek" data-only="night" href="#posters"><img src="post00.jpg" alt="">Club Morvee posters</a><a class="peek" data-only="day" href="#brands"><img src="cp04.jpg" alt="">Cravia Bake House</a></header>
+<button class="ticker" data-only="night" type="button" aria-label="Club Morvee, Guest portraits, Reels, Aftermovies, Event posters, Morveeland. Tap to pause or play."><span aria-hidden="true">Club Morvee<i>&#10022;</i>Guest portraits<i>&#10022;</i>Reels<i>&#10022;</i>Aftermovies<i>&#10022;</i>Event posters<i>&#10022;</i>Morveeland<i>&#10022;</i>Club Morvee<i>&#10022;</i>Guest portraits<i>&#10022;</i>Reels<i>&#10022;</i>Aftermovies<i>&#10022;</i>Event posters<i>&#10022;</i>Morveeland<i>&#10022;</i></span></button><button class="ticker" data-only="day" type="button" aria-label="Cravia Bake House, Maskaa, Hotel The Signature, MG Cafe, Rolling Pin, EICS Tutorial, ET&amp;T-TCIL. Tap to pause or play."><span aria-hidden="true">Cravia Bake House<i>&#10022;</i>Maskaa<i>&#10022;</i>Hotel The Signature<i>&#10022;</i>MG Cafe<i>&#10022;</i>Rolling Pin<i>&#10022;</i>EICS Tutorial<i>&#10022;</i>ET&amp;T-TCIL<i>&#10022;</i>Cravia Bake House<i>&#10022;</i>Maskaa<i>&#10022;</i>Hotel The Signature<i>&#10022;</i>MG Cafe<i>&#10022;</i>Rolling Pin<i>&#10022;</i>EICS Tutorial<i>&#10022;</i>ET&amp;T-TCIL<i>&#10022;</i></span></button>
+<section class="words" data-only="night" aria-label="You celebrate, I shoot"><img src="p07.jpg" alt="" loading="lazy"><p data-move="-1">you celebrate</p><p data-move="1">I shoot it</p></section>
+<section class="words" data-only="day" aria-label="You make it, I design it"><img src="ms04.jpg" alt="" loading="lazy"><p data-move="-1">you make it</p><p data-move="1">I design it</p></section>
+<div id="night" data-only="night"><section id="photos"><div class="wrap"><h2 class="rise">the night</h2><p class="sub">Guest portraits from club nights. Currently working with Club Morvee, Benachity, Durgapur.</p>
+<div class="faces"><button class="face" data-full="p05.jpg" aria-label="Open portrait"><img src="p05.jpg" alt="Club night portrait" loading="lazy"></button><button class="face" data-full="p11.jpg" aria-label="Open portrait"><img src="p11.jpg" alt="Club night portrait" loading="lazy"></button><button class="face" data-full="p00.jpg" aria-label="Open portrait"><img src="p00.jpg" alt="Club night portrait" loading="lazy"></button><button class="face" data-full="p09.jpg" aria-label="Open portrait"><img src="p09.jpg" alt="Club night portrait" loading="lazy"></button></div><div class="grid"><button class="shot" data-full="p00.jpg" aria-label="Open photo 1"><img src="p00.jpg" alt="Club night portrait 1" loading="lazy" width="420" height="747"></button><button class="shot" data-full="p01.jpg" aria-label="Open photo 2"><img src="p01.jpg" alt="Club night portrait 2" loading="lazy" width="420" height="747"></button><button class="shot" data-full="p02.jpg" aria-label="Open photo 3"><img src="p02.jpg" alt="Club night portrait 3" loading="lazy" width="420" height="747"></button><button class="shot" data-full="p03.jpg" aria-label="Open photo 4"><img src="p03.jpg" alt="Club night portrait 4" loading="lazy" width="420" height="747"></button><button class="shot" data-full="p04.jpg" aria-label="Open photo 5"><img src="p04.jpg" alt="Club night portrait 5" loading="lazy" width="420" height="747"></button><button class="shot" data-full="p05.jpg" aria-label="Open photo 6"><img src="p05.jpg" alt="Club night portrait 6" loading="lazy" width="420" height="747"></button><button class="shot" data-full="p06.jpg" aria-label="Open photo 7"><img src="p06.jpg" alt="Club night portrait 7" loading="lazy" width="420" height="747"></button><button class="shot" data-full="p07.jpg" aria-label="Open photo 8"><img src="p07.jpg" alt="Club night portrait 8" loading="lazy" width="420" height="747"></button><button class="shot extra" data-full="p08.jpg" aria-label="Open photo 9"><img src="p08.jpg" alt="Club night portrait 9" loading="lazy" width="420" height="747"></button><button class="shot extra" data-full="p09.jpg" aria-label="Open photo 10"><img src="p09.jpg" alt="Club night portrait 10" loading="lazy" width="420" height="747"></button><button class="shot extra" data-full="p10.jpg" aria-label="Open photo 11"><img src="p10.jpg" alt="Club night portrait 11" loading="lazy" width="420" height="747"></button><button class="shot extra" data-full="p11.jpg" aria-label="Open photo 12"><img src="p11.jpg" alt="Club night portrait 12" loading="lazy" width="420" height="747"></button><button class="shot extra" data-full="p12.jpg" aria-label="Open photo 13"><img src="p12.jpg" alt="Club night portrait 13" loading="lazy" width="420" height="747"></button><button class="shot extra" data-full="p13.jpg" aria-label="Open photo 14"><img src="p13.jpg" alt="Club night portrait 14" loading="lazy" width="420" height="747"></button><button class="shot extra" data-full="p14.jpg" aria-label="Open photo 15"><img src="p14.jpg" alt="Club night portrait 15" loading="lazy" width="420" height="747"></button><button class="shot extra" data-full="p15.jpg" aria-label="Open photo 16"><img src="p15.jpg" alt="Club night portrait 16" loading="lazy" width="420" height="747"></button><button class="shot extra" data-full="p16.jpg" aria-label="Open photo 17"><img src="p16.jpg" alt="Club night portrait 17" loading="lazy" width="420" height="747"></button><button class="shot extra" data-full="p17.jpg" aria-label="Open photo 18"><img src="p17.jpg" alt="Club night portrait 18" loading="lazy" width="420" height="747"></button><button class="shot extra" data-full="p18.jpg" aria-label="Open photo 19"><img src="p18.jpg" alt="Club night portrait 19" loading="lazy" width="420" height="747"></button><button class="shot extra" data-full="p19.jpg" aria-label="Open photo 20"><img src="p19.jpg" alt="Club night portrait 20" loading="lazy" width="420" height="747"></button><button class="shot extra" data-full="p20.jpg" aria-label="Open photo 21"><img src="p20.jpg" alt="Club night portrait 21" loading="lazy" width="420" height="747"></button><button class="shot extra" data-full="p21.jpg" aria-label="Open photo 22"><img src="p21.jpg" alt="Club night portrait 22" loading="lazy" width="420" height="747"></button><button class="shot extra" data-full="p22.jpg" aria-label="Open photo 23"><img src="p22.jpg" alt="Club night portrait 23" loading="lazy" width="420" height="747"></button></div><button class="btn more" data-all="Show all 23 photos">Show all 23 photos</button></div></section>
+<section id="reels"><div class="wrap"><h2 class="rise">reels</h2><p class="sub">Vertical edits for Instagram and Facebook.</p><div class="reels"><figure class=""><video controls playsinline preload="none" poster="r1.jpg" src="r1.mp4"></video><figcaption>Blonde Night</figcaption></figure>
+<figure class=""><video controls playsinline preload="none" poster="r2.jpg" src="r2.mp4"></video><figcaption>Music Party</figcaption></figure>
+<figure class=""><video controls playsinline preload="none" poster="r3.jpg" src="r3.mp4"></video><figcaption>Ladies Night promo</figcaption></figure>
+<figure class=""><video controls playsinline preload="none" poster="r4.jpg" src="r4.mp4"></video><figcaption>Luminous, cocktail reel</figcaption></figure>
+<figure class=""><video controls playsinline preload="none" poster="r5.jpg" src="r5.mp4"></video><figcaption>One Love, drink pour</figcaption></figure>
+</div></div></section>
+<section id="films"><div class="wrap"><h2 class="rise">films</h2><p class="sub">Showreel, aftermovie and promo.</p><div class="films"><figure class=""><video controls playsinline preload="none" poster="pitch.jpg" src="pitch.mp4"></video><figcaption>Showreel, with sound</figcaption></figure>
+<figure class=""><video controls playsinline preload="none" poster="after.jpg" src="after.mp4"></video><figcaption>Blonde Night aftermovie</figcaption></figure>
+<figure class=""><video controls playsinline preload="none" poster="promo.jpg" src="promo.mp4"></video><figcaption>Club promo</figcaption></figure>
+</div></div></section>
+<section id="posters"><div class="wrap"><h2 class="rise">posters</h2><p class="sub">Weekly nights and offers at Club Morvee.</p><div class="posts"><button class="post" data-full="post00.jpg" aria-label="Open poster 1"><img src="post00.jpg" alt="Event poster 1" loading="lazy" width="1080" height="864"></button><button class="post" data-full="post01.jpg" aria-label="Open poster 2"><img src="post01.jpg" alt="Event poster 2" loading="lazy" width="1080" height="864"></button><button class="post" data-full="post02.jpg" aria-label="Open poster 3"><img src="post02.jpg" alt="Event poster 3" loading="lazy" width="1080" height="864"></button><button class="post" data-full="post03.jpg" aria-label="Open poster 4"><img src="post03.jpg" alt="Event poster 4" loading="lazy" width="1080" height="864"></button><button class="post" data-full="post04.jpg" aria-label="Open poster 5"><img src="post04.jpg" alt="Event poster 5" loading="lazy" width="1080" height="864"></button><button class="post" data-full="post05.jpg" aria-label="Open poster 6"><img src="post05.jpg" alt="Event poster 6" loading="lazy" width="1080" height="864"></button><button class="post extra" data-full="post06.jpg" aria-label="Open poster 7"><img src="post06.jpg" alt="Event poster 7" loading="lazy" width="1080" height="864"></button><button class="post extra" data-full="post07.jpg" aria-label="Open poster 8"><img src="post07.jpg" alt="Event poster 8" loading="lazy" width="1080" height="864"></button><button class="post extra" data-full="post08.jpg" aria-label="Open poster 9"><img src="post08.jpg" alt="Event poster 9" loading="lazy" width="1080" height="864"></button><button class="post extra" data-full="post09.jpg" aria-label="Open poster 10"><img src="post09.jpg" alt="Event poster 10" loading="lazy" width="1080" height="864"></button><button class="post extra" data-full="post10.jpg" aria-label="Open poster 11"><img src="post10.jpg" alt="Event poster 11" loading="lazy" width="1080" height="864"></button><button class="post extra" data-full="post11.jpg" aria-label="Open poster 12"><img src="post11.jpg" alt="Event poster 12" loading="lazy" width="1080" height="864"></button><button class="post extra" data-full="post12.jpg" aria-label="Open poster 13"><img src="post12.jpg" alt="Event poster 13" loading="lazy" width="1080" height="864"></button></div><button class="btn more" data-all="Show all 13 posters">Show all 13 posters</button><h4>More night specials</h4><div class="stills"><button class="still" data-full="m_morvee1.jpg" aria-label="Enlarge: Club Morvee event posters"><img src="m_morvee1.jpg" alt="Club Morvee event posters" loading="lazy"></button><button class="still" data-full="m_morvee2.jpg" aria-label="Enlarge: Club Morvee night specials"><img src="m_morvee2.jpg" alt="Club Morvee night specials" loading="lazy"></button></div>
+</div></section></div>
+<section id="brands" data-only="day"><div class="wrap"><h2 class="rise">brand work</h2><p class="sub">Pick a client.</p><div class="faces"><button class="face print" data-full="cp04.jpg" aria-label="Open design"><img src="cp04.jpg" alt="Cravia cheesecake post" loading="lazy"></button><button class="face print" data-full="ms00.jpg" aria-label="Open design"><img src="ms00.jpg" alt="Maskaa cocktail post" loading="lazy"></button><button class="face print" data-full="cp03.jpg" aria-label="Open design"><img src="cp03.jpg" alt="Cravia cookie post" loading="lazy"></button><button class="face print" data-full="ms07.jpg" aria-label="Open design"><img src="ms07.jpg" alt="Maskaa sushi post" loading="lazy"></button></div><div class="tabs" role="tablist" aria-label="Clients"><button role="tab" id="t-cravia" aria-controls="c-cravia" data-c="cravia">Cravia Bake House</button><button role="tab" id="t-maskaa" aria-controls="c-maskaa" data-c="maskaa">Maskaa</button><button role="tab" id="t-signature" aria-controls="c-signature" data-c="signature">Hotel The Signature</button><button role="tab" id="t-morvee" aria-controls="c-morvee" data-c="morvee">Morveeland</button><button role="tab" id="t-brand" aria-controls="c-brand" data-c="brand">Brand identity</button><button role="tab" id="t-edu" aria-controls="c-edu" data-c="edu">Education</button><button role="tab" id="t-shoots" aria-controls="c-shoots" data-c="shoots">Shoots</button></div><div class="panel" role="tabpanel" id="c-cravia" aria-labelledby="t-cravia"><h3>Cravia Bake House <em>Social media and Meta Ads</em></h3><p class="sub">Posts, feed, festive campaigns, reels and paid campaigns.</p><div class="art masonry"><button class="piece" data-full="cp00.jpg" aria-label="Enlarge: Soft crumbs, silky cream, bold berry"><img src="cp00.jpg" alt="Soft crumbs, silky cream, bold berry" loading="lazy"></button><button class="piece" data-full="cp01.jpg" aria-label="Enlarge: Artisanal crumb bread"><img src="cp01.jpg" alt="Artisanal crumb bread" loading="lazy"></button><button class="piece" data-full="cp02.jpg" aria-label="Enlarge: Dry cake"><img src="cp02.jpg" alt="Dry cake" loading="lazy"></button><button class="piece" data-full="cp03.jpg" aria-label="Enlarge: Biscoff cookies"><img src="cp03.jpg" alt="Biscoff cookies" loading="lazy"></button><button class="piece" data-full="cp04.jpg" aria-label="Enlarge: Our all time favorite cheesecake"><img src="cp04.jpg" alt="Our all time favorite cheesecake" loading="lazy"></button><button class="piece" data-full="cp05.jpg" aria-label="Enlarge: Deep chocolate cookie"><img src="cp05.jpg" alt="Deep chocolate cookie" loading="lazy"></button></div>
+<h4>Reels</h4><div class="reels"><figure class=""><video controls playsinline preload="none" poster="cr01.jpg" src="cr01.mp4"></video><figcaption>Cupcake box packing</figcaption></figure>
+<figure class=""><video controls playsinline preload="none" poster="cr02.jpg" src="cr02.mp4"></video><figcaption>Birthday cake making</figcaption></figure>
+<figure class=""><video controls playsinline preload="none" poster="cr03.jpg" src="cr03.mp4"></video><figcaption>Order packing</figcaption></figure>
+<figure class=""><video controls playsinline preload="none" poster="cr04.jpg" src="cr04.mp4"></video><figcaption>Customised cake</figcaption></figure>
+<figure class=""><video controls playsinline preload="none" poster="cr05.jpg" src="cr05.mp4"></video><figcaption>Butterfly cake</figcaption></figure>
+<figure class=""><video controls playsinline preload="none" poster="cr06.jpg" src="cr06.mp4"></video><figcaption>Rainy day savouries</figcaption></figure>
+<figure class=""><video controls playsinline preload="none" poster="cr07.jpg" src="cr07.mp4"></video><figcaption>Mother's Day gift</figcaption></figure>
+<figure class=""><video controls playsinline preload="none" poster="cr08.jpg" src="cr08.mp4"></video><figcaption>Cake layering</figcaption></figure>
+<figure class=""><video controls playsinline preload="none" poster="cr09.jpg" src="cr09.mp4"></video><figcaption>Chocolate bakes</figcaption></figure>
+<figure class=""><video controls playsinline preload="none" poster="cr10.jpg" src="cr10.mp4"></video><figcaption>Rakhi cupcakes</figcaption></figure>
+<figure class=""><video controls playsinline preload="none" poster="cr11.jpg" src="cr11.mp4"></video><figcaption>Fresh fruit cake</figcaption></figure>
+</div>
+<h4>Meta Ads results</h4><div class="stats"><p><b>1,572</b>Instagram profile visits</p><p><b>&#8377;1,844</b>total ad spend</p><p><b>&#8377;1.17</b>average cost per visit</p></div><p class="sub">7 campaigns. Best one: 224 visits at &#8377;0.84 each.</p><div class="stills"><button class="still" data-full="m_adshots.jpg" aria-label="Enlarge: Ads Manager screenshots of the Cravia campaigns"><img src="m_adshots.jpg" alt="Ads Manager screenshots of the Cravia campaigns" loading="lazy"></button></div>
+<h4>Instagram feed</h4><div class="stills"><button class="still" data-full="m_crfeed.jpg" aria-label="Enlarge: Cravia Instagram feed"><img src="m_crfeed.jpg" alt="Cravia Instagram feed" loading="lazy"></button></div>
+</div><div class="panel" role="tabpanel" id="c-maskaa" aria-labelledby="t-maskaa"><h3>Maskaa <em>Food stories</em></h3><p class="sub">Campaign artwork and kitchen reels.</p><div class="art"><button class="piece" data-full="ms00.jpg" aria-label="Enlarge: Crafted to impress cocktail"><img src="ms00.jpg" alt="Crafted to impress cocktail" loading="lazy"></button><button class="piece" data-full="ms01.jpg" aria-label="Enlarge: Sip the moment"><img src="ms01.jpg" alt="Sip the moment" loading="lazy"></button><button class="piece" data-full="ms02.jpg" aria-label="Enlarge: Coffee benefits"><img src="ms02.jpg" alt="Coffee benefits" loading="lazy"></button><button class="piece" data-full="ms03.jpg" aria-label="Enlarge: Have a sip"><img src="ms03.jpg" alt="Have a sip" loading="lazy"></button><button class="piece" data-full="ms04.jpg" aria-label="Enlarge: Chocolate brownie"><img src="ms04.jpg" alt="Chocolate brownie" loading="lazy"></button><button class="piece" data-full="ms05.jpg" aria-label="Enlarge: Saucy smoky chicken"><img src="ms05.jpg" alt="Saucy smoky chicken" loading="lazy"></button><button class="piece" data-full="ms06.jpg" aria-label="Enlarge: Steamed momos"><img src="ms06.jpg" alt="Steamed momos" loading="lazy"></button><button class="piece" data-full="ms07.jpg" aria-label="Enlarge: Authentic sushi"><img src="ms07.jpg" alt="Authentic sushi" loading="lazy"></button><button class="piece" data-full="ms08.jpg" aria-label="Enlarge: Lunch completed dessert"><img src="ms08.jpg" alt="Lunch completed dessert" loading="lazy"></button><button class="piece" data-full="ms09.jpg" aria-label="Enlarge: Teppanyaki chicken"><img src="ms09.jpg" alt="Teppanyaki chicken" loading="lazy"></button><button class="piece" data-full="ms10.jpg" aria-label="Enlarge: Hara bhara cigar rolls"><img src="ms10.jpg" alt="Hara bhara cigar rolls" loading="lazy"></button><button class="piece" data-full="ms11.jpg" aria-label="Enlarge: Freshly baked pizza"><img src="ms11.jpg" alt="Freshly baked pizza" loading="lazy"></button></div>
+<h4>Reels</h4><div class="reels"><figure class=""><video controls playsinline preload="none" poster="msk1.jpg" src="msk1.mp4"></video><figcaption>Effortless on the plate</figcaption></figure>
+<figure class=""><video controls playsinline preload="none" poster="msk2.jpg" src="msk2.mp4"></video><figcaption>From grill to table</figcaption></figure>
+</div>
+</div><div class="panel" role="tabpanel" id="c-signature" aria-labelledby="t-signature"><h3>Hotel The Signature <em>Menu and promos</em></h3><p class="sub">Menu launches, promo creatives and reels, Asansol.</p><div class="stills"><button class="still" data-full="m_sig.jpg" aria-label="Enlarge: Signature Asansol creatives"><img src="m_sig.jpg" alt="Signature Asansol creatives" loading="lazy"></button></div>
+<h4>Reel</h4><div class="reels"><figure class=""><video controls playsinline preload="none" poster="sig1.jpg" src="sig1.mp4"></video><figcaption>Every bite, a signature experience</figcaption></figure>
+</div>
+</div><div class="panel" role="tabpanel" id="c-morvee" aria-labelledby="t-morvee"><h3>Morveeland <em>Game zone</em></h3><p class="sub">Game offers and special day posts.</p><div class="art"><button class="piece" data-full="mv00.jpg" aria-label="Enlarge: Morveeland game VIP offer"><img src="mv00.jpg" alt="Morveeland game VIP offer" loading="lazy"></button><button class="piece" data-full="mv01.jpg" aria-label="Enlarge: World Chess Day"><img src="mv01.jpg" alt="World Chess Day" loading="lazy"></button><button class="piece" data-full="mv02.jpg" aria-label="Enlarge: Happy hours, 15% off"><img src="mv02.jpg" alt="Happy hours, 15% off" loading="lazy"></button><button class="piece" data-full="mv03.jpg" aria-label="Enlarge: Friday doubles, galaxy theme"><img src="mv03.jpg" alt="Friday doubles, galaxy theme" loading="lazy"></button><button class="piece" data-full="mv04.jpg" aria-label="Enlarge: Friday doubles, soldier theme"><img src="mv04.jpg" alt="Friday doubles, soldier theme" loading="lazy"></button><button class="piece" data-full="mv05.jpg" aria-label="Enlarge: Friday doubles, neon theme"><img src="mv05.jpg" alt="Friday doubles, neon theme" loading="lazy"></button><button class="piece" data-full="mv06.jpg" aria-label="Enlarge: World Environment Day"><img src="mv06.jpg" alt="World Environment Day" loading="lazy"></button></div>
+</div><div class="panel" role="tabpanel" id="c-brand" aria-labelledby="t-brand"><h3>Brand identity <em>MG Cafe and Rolling Pin</em></h3><p class="sub">Logos, menus, posters and packaging.</p><div class="stills"><button class="still" data-full="m_mgcafe.jpg" aria-label="Enlarge: MG Cafe branding"><img src="m_mgcafe.jpg" alt="MG Cafe branding" loading="lazy"></button><button class="still" data-full="m_rolling.jpg" aria-label="Enlarge: Rolling Pin identity and packaging"><img src="m_rolling.jpg" alt="Rolling Pin identity and packaging" loading="lazy"></button></div>
+</div><div class="panel" role="tabpanel" id="c-edu" aria-labelledby="t-edu"><h3>Education <em>EICS Tutorial and ET&amp;T-TCIL</em></h3><p class="sub">Awareness day, admission and course posts.</p><div class="stills"><button class="still" data-full="m_eics1.jpg" aria-label="Enlarge: EICS creatives, set one"><img src="m_eics1.jpg" alt="EICS creatives, set one" loading="lazy"></button><button class="still" data-full="m_eics2.jpg" aria-label="Enlarge: EICS creatives, set two"><img src="m_eics2.jpg" alt="EICS creatives, set two" loading="lazy"></button><button class="still" data-full="m_tcil1.jpg" aria-label="Enlarge: Course posts, set one"><img src="m_tcil1.jpg" alt="Course posts, set one" loading="lazy"></button><button class="still" data-full="m_tcil2.jpg" aria-label="Enlarge: Course posts, set two"><img src="m_tcil2.jpg" alt="Course posts, set two" loading="lazy"></button></div>
+</div><div class="panel" role="tabpanel" id="c-shoots" aria-labelledby="t-shoots"><h3>Shoots <em>Fashion and salon</em></h3><p class="sub">Boutique dress, saree and festive looks, and the Hairport salon.</p><div class="stills"><button class="still" data-full="m_dress.jpg" aria-label="Enlarge: Boutique dress shoot"><img src="m_dress.jpg" alt="Boutique dress shoot" loading="lazy"></button><button class="still" data-full="m_saree.jpg" aria-label="Enlarge: Saree shoot"><img src="m_saree.jpg" alt="Saree shoot" loading="lazy"></button><button class="still" data-full="m_festive.jpg" aria-label="Enlarge: Festive looks"><img src="m_festive.jpg" alt="Festive looks" loading="lazy"></button><button class="still" data-full="m_salon.jpg" aria-label="Enlarge: Hairport salon shoot"><img src="m_salon.jpg" alt="Hairport salon shoot" loading="lazy"></button></div>
+</div></div></section>
+<section id="about"><div class="wrap"><p class="say"><span>Every</span> <span>brand</span> <span>is</span> <span>different,</span> <span>so</span> <span>I</span> <span>start</span> <span>with</span> <span>yours.</span> <span>I</span> <span>shoot</span> <span>it,</span> <span>design</span> <span>it,</span> <span>post</span> <span>it</span> <span>and</span> <span>run</span> <span>the</span> <span>ads,</span> <span>from</span> <span>a</span> <span>club</span> <span>night</span> <span>to</span> <span>a</span> <span>bakery</span> <span>counter.</span></p>
+<div class="who"><img src="m_me.jpg" alt="Portrait of Manoj" loading="lazy"><div><h3>I am Manoj</h3><p>Graphic designer and Meta Ads specialist with 4+ years in photography, video and photo editing, and 2 years freelancing on branding, marketing, websites and product packaging. I work under the name Manopoly.</p></div></div></div></section>
+<section><div class="wrap"><div class="bento">
+<div class="rise"><strong>I shoot.<br>I design.<br><span style="color:var(--red)">I post.</span></strong><span>One person for the whole page.</span></div>
+<div class="rise"><strong>Cravia ad cost per profile visit</strong><span class="big">&#8377;1.17</span><span>Average over 7 campaigns.</span></div>
+<div class="rise pic" data-only="night"><img src="p03.jpg" alt="Club night portrait" loading="lazy"></div><div class="rise pic" data-only="day"><img src="ms01.jpg" alt="Maskaa drink post" loading="lazy"></div>
+<div class="rise pic" data-only="night"><img src="post03.jpg" alt="Club event poster" loading="lazy"></div><div class="rise pic" data-only="day"><img src="cp04.jpg" alt="Cravia cheesecake post" loading="lazy"></div>
+<div class="rise"><strong>Tools I work in</strong><div class="chips"><span>Photoshop</span><span>DaVinci Resolve</span><span>Meta Ads</span></div></div>
+<a class="rise hello" href="https://wa.me/918250006993" target="_blank" rel="noopener"><strong>Say hello on WhatsApp</strong><span class="num" style="color:#fff;font-size:34px;margin:0">82500 06993</span></a></div></div></section>
+<section id="services"><div class="wrap"><h2 class="giant rise">services</h2><details open><summary>Photography and reels</summary><div class="svc"><img src="p03.jpg" alt="" loading="lazy"><p>Guest portraits, DJ, crowd and drinks, then short reels and aftermovies for your page.</p></div></details><details><summary>Social media handling</summary><div class="svc"><img src="post01.jpg" alt="" loading="lazy"><p>Posting and keeping your page active, with posters and promo videos for nights and offers.</p></div></details><details><summary>Graphic design and branding</summary><div class="svc"><img src="m_rolling.jpg" alt="" loading="lazy"><p>Logos, menus, packaging and social creatives.</p></div></details><details><summary>Meta Ads</summary><div class="svc"><img src="m_adshots.jpg" alt="" loading="lazy"><p>Facebook and Instagram campaigns.</p></div></details><details><summary>Video editing and exterior design</summary><div class="svc"><img src="m_salon.jpg" alt="" loading="lazy"><p>Edits for brands, and exterior design work.</p></div></details><div style="margin-top:48px"><figure class=""><video controls playsinline preload="none" poster="portfolio.jpg" src="portfolio.mp4"></video><figcaption>Manopoly portfolio 2026, full video</figcaption></figure>
+</div></div></section>
+</main>
+<footer id="contact" class="dark end"><div class="wrap"><h2 class="rise">let's talk</h2><p class="sub">I'll show you what your club or brand can look like.</p><div class="num">82500 06993</div>
+<div class="btns"><a class="btn red" href="https://wa.me/918250006993" target="_blank" rel="noopener">WhatsApp me</a><a class="btn" href="tel:+918250006993">Call</a><button class="btn" id="copy" type="button">Copy number</button></div>
+<p class="mail"><a href="mailto:manopolyartist@gmail.com">manopolyartist@gmail.com</a><br><a href="https://manopolyartist.wixsite.com/home" target="_blank" rel="noopener">manopolyartist.wixsite.com/home</a></p><span class="logo">manopoly</span></div></footer>
+<div class="dock"><div class="switch" role="group" aria-label="Choose the work to see"><button data-go="night" aria-pressed="true">Night</button><button data-go="day" aria-pressed="false">Day</button></div></div>
+<dialog id="box" aria-label="Image viewer"><img id="big" alt=""><div class="bar"><button id="prev">Previous</button><button id="close">Close</button><button id="next">Next</button></div></dialog>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function client(k){$$('video').forEach(v=>v.pause());$$('[role=tab]').forEach(t=>{const on=t.dataset.c===k;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1});$$('.panel').forEach(p=>p.hidden=p.id!=='c-'+k)}
+$$('[role=tab]').forEach((t,i,all)=>{t.onclick=()=>client(t.dataset.c);t.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(!d)return;const n=all[(i+d+all.length)%all.length];n.focus();client(n.dataset.c)}});
+client('cravia');
+const root=document.documentElement;
+function side(x){$$('video').forEach(v=>v.pause());root.dataset.side=x;$$('[data-go]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.go===x));try{localStorage.setItem('side',x)}catch{}dispatchEvent(new Event('scroll'))}
+$$('[data-go]').forEach(b=>b.onclick=e=>{const go=b.dataset.go;if(go===root.dataset.side)return;const run=()=>{side(go);scrollTo({top:0,behavior:'instant'})};
+ if(calm||!document.startViewTransition)return run();
+ const x=e.clientX||innerWidth/2,y=e.clientY||innerHeight/2,r=Math.hypot(Math.max(x,innerWidth-x),Math.max(y,innerHeight-y));
+ document.startViewTransition(run).ready.then(()=>root.animate({clipPath:[`circle(0 at ${x}px ${y}px)`,`circle(${r}px at ${x}px ${y}px)`]},{duration:650,easing:'ease-in-out',pseudoElement:'::view-transition-new(root)'})).catch(()=>{})});
+function fromHash(){const h=location.hash.slice(1);if(['day','brands'].includes(h))side('day');else if(['night','photos','reels','films','posters'].includes(h))side('night');else return;const el=document.getElementById(h);el&&el.scrollIntoView()}
+let saved;try{saved=localStorage.getItem('side')}catch{}
+if(saved==='day')side('day');fromHash();addEventListener('hashchange',fromHash);
+$$('.more').forEach(m=>m.onclick=()=>{const g=m.previousElementSibling,o=g.classList.toggle('open');m.textContent=o?'Show fewer':m.dataset.all});
+if(!calm&&'IntersectionObserver' in window){
+ document.documentElement.classList.add('js');
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+ $$('.rise').forEach(el=>io.observe(el));
+ const bands=$$('.words'),say=$('.say'),spans=$$('.say span');let queued=false;
+ const move=()=>{queued=false;const h=innerHeight;
+  const band=bands.find(b=>b.offsetParent)||bands[0],r=band.getBoundingClientRect(),p=(h-r.top)/(h+r.height)-.5;
+  [...band.querySelectorAll('[data-move]')].forEach(el=>el.style.transform=`translateX(${p*el.dataset.move*22}vw)`);
+  const s=say.getBoundingClientRect(),q=Math.min(1,Math.max(0,(h*.9-s.top)/(h*.6)));
+  spans.forEach((w,i)=>w.style.opacity=i/spans.length<q?1:.18)};
+ addEventListener('scroll',()=>{if(!queued){queued=true;requestAnimationFrame(move)}},{passive:true});move()}
+const box=$('#box'),big=$('#big');let set=[],i=0;
+const show=n=>{i=(n+set.length)%set.length;big.src=set[i].dataset.full;big.alt=set[i].querySelector('img').alt};
+$$('[data-full]').forEach(b=>b.onclick=()=>{set=[...b.parentNode.children];show(set.indexOf(b));box.showModal()});
+$('#prev').onclick=()=>show(i-1);$('#next').onclick=()=>show(i+1);$('#close').onclick=()=>box.close();
+box.onclick=e=>{if(e.target===box)box.close()};
+addEventListener('keydown',e=>{if(!box.open)return;if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1)});
+document.addEventListener('play',e=>$$('video').forEach(v=>v!==e.target&&v.pause()),true);
+$('#copy').onclick=async e=>{const b=e.target;try{await navigator.clipboard.writeText('8250006993');b.textContent='Copied'}catch{b.textContent='Select the number above'}};
+</script>
+<script>
+(()=>{
+const all=s=>[...document.querySelectorAll(s)],bar=document.querySelector('.bar-top');
+all('.ticker').forEach(t=>t.onclick=()=>t.classList.toggle('stop'));
+const progress=()=>{const m=document.documentElement.scrollHeight-innerHeight;bar.style.transform=`scaleX(${m>0?Math.min(1,scrollY/m):0})`};
+addEventListener('scroll',progress,{passive:true});progress();
+if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
+document.documentElement.classList.add('js');
+const h1=document.querySelector('.hero h1');h1.setAttribute('aria-label','manopoly');let i=0;
+const split=n=>[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();for(const ch of c.textContent){const s=document.createElement('span');s.className='ch';s.setAttribute('aria-hidden','true');s.style.setProperty('--i',i++);s.textContent=ch;f.append(s)}c.replaceWith(f)}else split(c)});
+split(h1);
+// staggered entrance
+const fx=all('.faces>*,.grid>*,.posts>*,.reels>*,.films>*,.art>*,.stills>*,.bento>*,.who>*,summary,.tabs>*');
+fx.forEach(e=>{e.classList.remove('rise');e.classList.add('fx');e.style.setProperty('--d',([...e.parentNode.children].indexOf(e)%6)*80+'ms')});
+// numbers count up
+const count=el=>{const t=el.textContent,m=t.match(/[\d,]+(\.\d+)?/);if(!m)return;const end=parseFloat(m[0].replace(/,/g,'')),dp=m[1]?m[1].length-1:0;let start;
+ const step=now=>{start??=now;const p=Math.min(1,(now-start)/1200),v=end*(1-Math.pow(1-p,3));el.textContent=t.replace(m[0],v.toLocaleString('en-IN',{minimumFractionDigits:dp,maximumFractionDigits:dp}));if(p<1)requestAnimationFrame(step);else el.textContent=t};requestAnimationFrame(step)};
+const nums=all('.stats b,.bento .big,.hero .stat b');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target;io.unobserve(el);
+ if(nums.includes(el))return count(el);
+ el.classList.add('in');
+ // once settled, drop the entrance class so hover effects stay snappy
+ setTimeout(()=>el.classList.remove('fx','in'),1400);
+ // portraits light up one by one, so phones see the colour too
+ if(el.classList.contains('face')){const n=[...el.parentNode.children].indexOf(el);setTimeout(()=>{el.classList.add('lit');},900+n*350)}
+}),{rootMargin:'0px 0px -6% 0px'});
+fx.forEach(e=>io.observe(e));nums.forEach(e=>io.observe(e));
+// depth on the hero
+const hero=document.querySelector('.hero'),me=hero.querySelector('.me');
+addEventListener('scroll',()=>{if(scrollY<innerHeight){me.style.translate=`-50% ${scrollY*.12}px`;h1.style.translate=`0 ${scrollY*-.18}px`}},{passive:true});
+if(matchMedia('(hover:hover) and (pointer:fine)').matches){
+ hero.addEventListener('pointermove',e=>{const x=e.clientX/innerWidth-.5;me.style.marginLeft=x*-24+'px';h1.style.marginLeft=x*30+'px'});
+ all('.post,.piece,.bento>*').forEach(c=>{c.classList.add('tilt');
+  c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(800px) rotateX(${y*-8}deg) rotateY(${x*10}deg)`});
+  c.addEventListener('pointerleave',()=>c.style.transform='')})}
+})();
+</script></body></html>
